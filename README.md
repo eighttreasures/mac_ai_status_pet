@@ -92,7 +92,7 @@
 当前版本不支持。已覆盖的来源见上表；新增来源走插件系统或内置监控器接入流程。
 
 **Q: 更新检查是怎么工作的？**
-客户端匿名请求 `https://api.github.com/repos/YANG-sty/pet-status-releases/releases/latest`，对比 tag 版本号后提示；每 7 天检查一次，可在后台管理页关闭。
+客户端匿名请求 `https://api.github.com/repos/eighttreasures/mac_ai_status_pet/releases/latest`，对比 tag 版本号后提示；每 7 天检查一次，可在后台管理页关闭。
 
 ## License
 

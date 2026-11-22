@@ -22,7 +22,7 @@ Codex, Cursor, WorkBuddy, ZCode, Qoder/QoderCN, OpenCode, Trae, AutoClaw, Doubao
 ## Key facts for integration
 
 - Status colors: green = idle, red = working, yellow = waiting for input or approval (waiting takes priority)
-- Update check: anonymous `GET https://api.github.com/repos/YANG-sty/pet-status-releases/releases/latest`
+- Update check: anonymous `GET https://api.github.com/repos/eighttreasures/mac_ai_status_pet/releases/latest`
 - Release assets: `PetStatus-<version>.zip` containing `Pet Status.app`
 - Plugin protocol: newline-delimited JSON over stdin/stdout, hot-reloaded via FSEvents
 - Bundle identifier: `com.yanglongfei.status-codex-pet`
