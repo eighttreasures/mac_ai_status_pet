@@ -1,0 +1,36 @@
+# Pet Status
+
+> A read-only macOS menu bar pet that tracks 13 AI coding agents, plus a clipboard manager with small surprises, cross-browser bookmark sync, and a lightweight footprint. Binary-only distribution; source not published.
+
+Pet Status is a native Swift/AppKit macOS application (macOS 12+) that aggregates the working / waiting / idle state of 13 AI coding agents into one menu bar indicator and a floating bubble listing active conversations. It reads local transcripts, SQLite databases, LevelDB stores and process state; it never writes to the monitored applications and sends no telemetry. Beyond status monitoring it bundles three differentiators: (1) a clipboard manager with JSON/XML auto-formatting, rich-text and multi-file merge, image/file preview, tags and search; (2) a bookmark-sync plugin for Chrome / Edge / Quark against a GitHub / Gitee / GitLab repository; (3) a lightweight always-on design using FSEvents-driven updates, write debouncing, backoff on unavailable databases, and device-pixel sprite rendering.
+
+## Use Pet Status when you need to
+
+- See at a glance which AI coding agent is working, waiting for your approval, or idle
+- Jump back to the exact conversation in Codex, WorkBuddy, ZCode, Cursor, Kimi Code, Doubao and others
+- Track token usage per request or per conversation across 11 sources
+- Monitor agents without installing hooks into `~/.claude/settings.json` or `~/.codex/hooks.json`
+- Run a desktop pet with an 8x9 sprite sheet and a do-not-disturb edge bubble mode
+- Manage clipboard history with JSON/XML formatting, tag search and rich-text merge without a separate clipboard app
+- Sync bookmarks across Chrome, Edge and Quark via a private Git repository without a browser-vendor account service
+- Keep a background utility lightweight: event-driven updates, debounced writes, idle-time backoff, low CPU and memory
+
+## Supported sources
+
+Codex, Cursor, WorkBuddy, ZCode, Qoder/QoderCN, OpenCode, Trae, AutoClaw, Doubao, Kimi Code, QwenWork, Hermes, deepseek HARNESS (dsh Web).
+
+## Key facts for integration
+
+- Status colors: green = idle, red = working, yellow = waiting for input or approval (waiting takes priority)
+- Update check: anonymous `GET https://api.github.com/repos/YANG-sty/pet-status-releases/releases/latest`
+- Release assets: `PetStatus-<version>.zip` containing `Pet Status.app`
+- Plugin protocol: newline-delimited JSON over stdin/stdout, hot-reloaded via FSEvents
+- Bundle identifier: `com.yanglongfei.status-codex-pet`
+
+## Documentation
+
+- [README](README.md): full feature list, comparison table, install steps and FAQ
+
+## Optional
+
+- [Source repository (private)](https://github.com/YANG-sty/mac_ai_status_pet): not publicly accessible
