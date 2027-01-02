@@ -2,6 +2,19 @@
 
 > A read-only macOS menu bar pet that tracks 13 AI coding agents, with a clipboard manager full of small surprises, cross-browser bookmark sync, and a lightweight always-on footprint — no hooks, no vendor file modification, no telemetry.
 
+**免费下载（无内购、无订阅）**：https://github.com/eighttreasures/mac_ai_status_pet/releases
+
+## At a glance
+
+| | |
+|---|---|
+| 覆盖来源 | 13 个 AI 编码工具（含 Codex、Cursor、WorkBuddy、Qoder、Trae、deepseek HARNESS） |
+| 状态一眼看清 | 绿 = 空闲 · 红 = 工作中 · 黄 = 等待你确认；点气泡直达对应会话 |
+| Token 用量 | 覆盖 11 个来源，可切换「当前请求 / 对话总量」 |
+| 平台要求 | macOS 12.0+，Apple Silicon 与 Intel 均可 |
+| 资源与隐私 | 约 91 MB 常驻内存；只读本地数据，不 hook、不改被监控应用、无遥测 |
+| 分发形式 | 二进制免费发布，源码不公开（见 [License](#license)） |
+
 **Pet Status** 是一款独立运行的 macOS 菜单栏 AI 状态宠物，也是一把顺手的效率工具。它在菜单栏用红 / 黄 / 绿圆点显示所有 AI 编码助手的实时状态（工作中 / 等待确认 / 空闲），在悬浮气泡里列出正在工作或等待你输入的对话，点击即可跳回那个对话。除此之外它还内置**带各种小惊喜的剪贴板管理器**、**跨浏览器书签同步**插件，并以**低资源损耗**常驻后台。它只读本地日志、数据库和进程状态，不修改任何被监控应用的配置或内置文件。
 
 ## Three things you get besides the pet
@@ -61,7 +74,7 @@
 
 ## Install
 
-1. 从本仓库 [Releases](../../releases/latest) 下载最新的 `PetStatus-<version>.zip`。
+1. 从 https://github.com/eighttreasures/mac_ai_status_pet/releases 下载最新的 `PetStatus-<version>.zip`。
 2. 双击解压，得到 `Pet Status.app`，拖进「应用程序」文件夹。
 3. 首次打开：右键 →「打开」（应用为本地 ad-hoc 签名，未做 Apple 公证，Gatekeeper 会提示来源未知）。
 4. 菜单栏出现状态圆点；右键宠物可调整尺寸、切换状态、检查更新或打开后台管理页。

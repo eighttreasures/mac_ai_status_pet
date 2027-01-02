@@ -1,0 +1,27 @@
+Pet Status — Freeware License (Binary Distribution)
+
+Copyright (c) 2026 eighttreasures
+
+Permission is granted to download, install, and use the Pet Status macOS
+application binary (the "Software") free of charge, for personal and
+commercial use, with no in-app purchases and no subscription.
+
+The Software is provided "AS IS", without warranty of any kind, express or
+implied, including but not limited to the warranties of merchantability,
+fitness for a particular purpose and noninfringement. In no event shall the
+author be liable for any claim, damages, or other liability arising from,
+out of, or in connection with the Software or the use thereof.
+
+Restrictions:
+- The Software is distributed as a compiled binary only. Its source code is
+  not published and is not licensed under this agreement.
+- You may not reverse engineer, decompile, disassemble, or redistribute the
+  Software as your own product, nor remove any copyright notices.
+- Official downloads are distributed exclusively via the Releases page:
+  https://github.com/eighttreasures/mac_ai_status_pet/releases
+
+中文说明：Pet Status 为免费软件，仅以二进制形式发布，源码不公开。允许免费
+下载、安装和使用（个人与商业用途均可，无内购、无订阅）；禁止反编译、逆向
+工程或以自有产品名义再分发。软件按「现状」提供，不附带任何明示或默示担保。
+
+Contact / 联系：https://github.com/eighttreasures/mac_ai_status_pet/issues
